@@ -1,0 +1,10 @@
+id,piap_id,nivel_origem,nivel_destino,campo_escalonado_id,motivo,criado_em
+1,1,N1,N2,,Início,2026-05-01 06:00
+2,1,N2,N3,1,Apoio,2026-05-01 06:05
+3,1,N3,N4,2,Revisão,2026-05-01 06:10
+4,1,N4,N5,3,Diretoria,2026-05-01 06:15
+5,2,N2,N3,1,PIAP diverso,2026-05-01 06:20
+6,2,N4,N5,5,Nível incompatível,2026-05-01 06:21
+7,2,N3,N4,99,Vínculo inexistente,2026-05-01 06:22
+8,2,N1,N2,9,Referência circular,2026-05-01 06:23
+9,2,N2,N1,8,Retorno ao nível de origem,2026-05-01 06:24

@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Refatoracao.Api/Refatoracao.Api.csproj" />
+    <ProjectReference Include="../../tools/Refatoracao.Carga/Refatoracao.Carga.csproj" ReferenceOutputAssembly="false" />
+    <None Update="Dados/*.csv" CopyToOutputDirectory="PreserveNewest" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.10" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="coverlet.collector" Version="6.0.4" PrivateAssets="all" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" PrivateAssets="all" />
+    <Using Include="Xunit" />
+  </ItemGroup>
+  <!-- A ferramenta de console precisa das próprias dependências fora do runtime do ASP.NET. -->
+  <Target Name="CopiarFerramentaCarga" AfterTargets="Build">
+    <ItemGroup>
+      <ArquivosCarga Include="../../tools/Refatoracao.Carga/bin/$(Configuration)/$(TargetFramework)/*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(ArquivosCarga)" DestinationFolder="$(TargetDir)Carga" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

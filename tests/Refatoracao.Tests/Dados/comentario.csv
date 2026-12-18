@@ -1,0 +1,10 @@
+id,entidade_tipo,entidade_id,pessoa_id,texto,criado_em
+1,PIAP,1,10,Primeiro,2026-05-01 06:00
+2,PIAP,1,20,Segundo,2026-05-01 06:01
+3,PIAP,1,10,Terceiro,2026-05-01 06:02
+4,PIAP,1,20,Quarto,2026-05-01 06:03
+5,PIAP,1,10,Quinto,2026-05-01 06:04
+6,PIAP,1,20,Sexto,2026-05-01 06:04
+7,REUNIAO,1,20,Ata,2026-05-01 06:05
+8,PLANO,1,10,Revisado,2026-05-01 06:05
+9,PLANO,2,10,Cancelado,2026-05-01 06:05

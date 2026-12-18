@@ -1,0 +1,7 @@
+id,planta_id,indicador_id,periodo,valor,tipo_periodo
+1,1,4,2026-05-01,84,DIA
+2,1,4,2026-05-01,"86,5",DIA
+3,1,4,2026-05-01,80,MES
+4,2,4,2026-05-01,95,DIA
+5,1,4,2026-04-30,96,DIA
+6,1,1,2026-05-01,invalida,DIA

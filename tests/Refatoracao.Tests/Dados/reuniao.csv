@@ -1,0 +1,9 @@
+id,planta_id,nivel,data_reuniao,dia_semana,inicio,fim,status,campo_timer_segundos,resumo_texto
+1,1,N1,2026-05-01,sexta-feira,2026-05-01 06:00,2026-05-01 06:05,CONCLUIDA,300,"Ação, prazo e dono"
+2,1,N1,2026-05-01,sexta-feira,2026-05-01 13:59:59,,EM_ANDAMENTO,0,
+3,1,N2,2026-05-01,sexta-feira,2026-05-01 14:00,,AGENDADA,0,
+4,1,N2,2026-05-01,sexta-feira,2026-05-01 21:59:59,,AGENDADA,0,
+5,1,N3,2026-05-01,sexta-feira,2026-05-01 22:00,,AGENDADA,0,
+6,1,N3,2026-05-01,sexta-feira,2026-05-01 05:59:59,,AGENDADA,0,
+7,2,N1,2026-05-01,sexta-feira,2026-05-01 06:00,,CONCLUIDA,0,
+3000000000,1,N5,2026-05-01,sexta-feira,,,AGENDADA,0,

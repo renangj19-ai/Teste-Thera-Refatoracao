@@ -1,0 +1,7 @@
+id,planta_id,reuniao_id,indicador_id,periodo,real,acumulado,override_valor,origem,payload
+1,1,1,4,2026-05-01,99,97,,SENSOR,{}
+2,1,1,4,2026-05-01,70,82,"79,5",MANUAL,"{""justificativa"":""Revisão de turno""}"
+3,1,1,1,2026-05-01,9,7,0,MANUAL,{}
+4,2,7,4,2026-05-01,92,90,,SENSOR,{}
+5,1,,4,2026-04-30,69,70,,SENSOR,{}
+6,2,,3,2026-05-01,,8,,SENSOR,{}

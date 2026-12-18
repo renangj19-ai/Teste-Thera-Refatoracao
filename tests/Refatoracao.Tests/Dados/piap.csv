@@ -1,0 +1,4 @@
+id,planta_id,reuniao_id,criado_por,problema,impacto,acao_imediata,top3,go_and_see,suporte_solicitado,status,criado_em
+1,1,1,10,Falha,Perda,Parar,true,true,true,ABERTO,2026-05-01 06:00
+2,1,1,20,Atraso,Parada,Rever,false,false,false,ABERTO,2026-05-01 06:01
+3,1,1,,Outro,Teste,Tratar,true,false,false,CONCLUIDO,2026-05-01 06:02

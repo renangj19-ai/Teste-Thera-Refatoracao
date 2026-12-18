@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Refatoracao.Infrastructure/Refatoracao.Infrastructure.csproj" />
+    <EmbeddedResource Include="../../sql/*.sql" />
+  </ItemGroup>
+</Project>

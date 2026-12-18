@@ -1,0 +1,54 @@
+name: refatoracao-docker
+
+x-conexao: &conexao
+  PGR_DB_HOST: banco
+  PGR_DB_PORT: "5432"
+  PGR_DB_NAME: refatoracao
+
+services:
+  banco:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: refatoracao
+      POSTGRES_USER: administrador
+      POSTGRES_PASSWORD: ${REFATORACAO_DB_PASSWORD:?Execute o instalador Docker}
+      SENHA_API: ${REFATORACAO_API_PASSWORD:?Execute o instalador Docker}
+    volumes:
+      - dados:/var/lib/postgresql/data
+      - ./scripts/usuario-api.sql:/docker-entrypoint-initdb.d/01-usuario-api.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 2s
+      timeout: 3s
+      retries: 45
+
+  carga:
+    build:
+      context: .
+      target: carga
+    depends_on:
+      banco:
+        condition: service_healthy
+    environment:
+      <<: *conexao
+      PGR_DB_USER: administrador
+      PGR_DB_PASSWORD: ${REFATORACAO_DB_PASSWORD:?Execute o instalador Docker}
+
+  api:
+    build:
+      context: .
+      target: api
+    restart: unless-stopped
+    depends_on:
+      carga:
+        condition: service_completed_successfully
+    environment:
+      <<: *conexao
+      PGR_DB_USER: leitor_api
+      PGR_DB_PASSWORD: ${REFATORACAO_API_PASSWORD:?Execute o instalador Docker}
+    ports:
+      - "127.0.0.1:${REFATORACAO_PORTA:-3300}:8080"
+
+volumes:
+  dados:

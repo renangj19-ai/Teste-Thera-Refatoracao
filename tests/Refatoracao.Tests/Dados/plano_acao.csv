@@ -1,0 +1,6 @@
+id,reuniao_id,planta_id,dono_id,descricao,prazo,status,semaforo,concluido
+1,1,1,20,Revisar prazo,2026-06-01,EM_ANDAMENTO,VERDE,false
+2,1,1,10,Cancelado,,CANCELADO,,false
+3,1,1,10,Finalizado,,CONCLUIDO,,false
+4,1,1,10,Baixa manual,,EM_ANDAMENTO,,true
+5,1,1,,Pendente,,NAO_INICIADO,,false
